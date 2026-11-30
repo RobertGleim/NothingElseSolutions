@@ -155,7 +155,7 @@ const Home = () => {
 
             <BoroughlineCarousel
               images={[
-                { src: '/images/boroughline/map.png', alt: 'Boroughline live map with nearby stations' },
+                { src: '/images/boroughline/nyc-map.webp', alt: 'Boroughline map showing the A line in Midtown Manhattan' },
                 { src: '/images/boroughline/arrivals.png', alt: 'Boroughline live arrivals board screen' },
                 { src: '/images/boroughline/alerts.png', alt: 'Boroughline live MTA service alerts screen' },
                 { src: '/images/boroughline/plan.png', alt: 'Boroughline GPS route planner screen' }
