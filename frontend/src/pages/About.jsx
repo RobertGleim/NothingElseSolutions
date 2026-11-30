@@ -30,6 +30,12 @@ const About = () => {
     }
   ]
 
+  const boroughlineScreens = [
+    { src: '/images/boroughline/subway-arrivals.webp', alt: 'Boroughline subway arrivals board for the F train' },
+    { src: '/images/boroughline/bus-map.webp', alt: 'Boroughline bus map with Brooklyn routes and stops' },
+    { src: '/images/boroughline/service-alerts.webp', alt: 'Boroughline service alerts with filters for each subway line' }
+  ]
+
   const certifications = [
     { name: 'Software Engineer Certificate – Full Stack', issuer: 'Coding Temple' },
     { name: 'AI Fundamentals: Foundations for Understanding AI', issuer: 'IBM Skills Build' },
@@ -63,6 +69,38 @@ const About = () => {
             </a>
           </div>
         </div>
+
+        {/* Founder Section */}
+        <section className="founder-section" id="boroughline" aria-labelledby="founder-title">
+          <div className="founder-intro">
+            <img
+              className="founder-photo"
+              src="/images/robert-gleim.webp"
+              alt="Robert Gleim"
+              width="400"
+              height="400"
+            />
+            <h2 id="founder-title">Who makes <span className="text-gradient">Boroughline</span></h2>
+            <p>
+              I&apos;m Robert Gleim, an independent developer. I made Boroughline, an Android app
+              for getting around New York City.
+            </p>
+            <p>
+              One trip across the city can mean using one app for the subway, another for the bus,
+              and another for the train. Boroughline puts them together, with live arrivals,
+              service alerts, and elevator outage status.
+            </p>
+            <p>
+              Questions or problems? Email{' '}
+              <a href="mailto:customerservice@nothingelsesolutions.com">customerservice@nothingelsesolutions.com</a>.
+            </p>
+          </div>
+          <div className="founder-screens">
+            {boroughlineScreens.map(({ src, alt }) => (
+              <img key={src} src={src} alt={alt} width="720" height="1370" loading="lazy" />
+            ))}
+          </div>
+        </section>
 
         {/* Skills Section */}
         <div className="skills-section">

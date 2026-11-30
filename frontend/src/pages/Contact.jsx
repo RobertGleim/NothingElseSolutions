@@ -124,6 +124,33 @@ const Contact = () => {
             </button>
           </form>
         </div>
+
+        <section className="data-deletion" id="delete-data" aria-labelledby="data-deletion-title">
+          <h2 id="data-deletion-title">Delete your <span className="text-gradient">Boroughline</span> data</h2>
+          <p>
+            Email{' '}
+            <a href="mailto:customerservice@nothingelsesolutions.com?subject=Delete%20my%20data">customerservice@nothingelsesolutions.com</a>
+            {' '}with the subject &quot;Delete my data&quot;.
+          </p>
+          <dl>
+            <div>
+              <dt>App and purchase records</dt>
+              <dd>
+                Include your RevenueCat ID. Copy it from Settings &gt; Privacy &amp; Data Policy
+                before you uninstall the app.
+              </dd>
+            </div>
+            <div>
+              <dt>Support messages</dt>
+              <dd>Email us from the address you used to contact us.</dd>
+            </div>
+          </dl>
+          {/* Full page load: the live policy is a static page, and the router doesn't scroll to #delete-data */}
+          <p>
+            If you can&apos;t find your ID,{' '}
+            <a href="/boroughline/privacy-policy#delete-data">see the full steps</a>.
+          </p>
+        </section>
       </div>
     </div>
   )

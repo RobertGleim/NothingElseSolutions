@@ -70,6 +70,41 @@
   gap: var(--space-lg);
 }
 
+.data-deletion {
+  max-width: 800px;
+  margin: var(--space-3xl) auto 0;
+  color: var(--text-secondary);
+  line-height: 1.7;
+}
+
+.data-deletion h2 {
+  font-size: 2rem;
+  color: var(--text-primary);
+  margin-bottom: var(--space-md);
+  text-wrap: balance;
+}
+
+.data-deletion dl {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-lg) var(--space-2xl);
+  margin: var(--space-lg) 0;
+}
+
+.data-deletion dt {
+  color: var(--text-primary);
+  font-weight: 600;
+  margin-bottom: var(--space-xs);
+}
+
+.data-deletion a {
+  color: var(--text-primary);
+  text-decoration: underline;
+  text-decoration-color: var(--color-primary);
+  text-underline-offset: 3px;
+  overflow-wrap: anywhere;
+}
+
 @media (max-width: 1024px) {
   .contact-layout {
     grid-template-columns: 1fr;
@@ -87,8 +122,9 @@
 }
 
 @media (max-width: 640px) {
-  .form-row {
-    grid-template-columns: 1fr;
+  .form-row,
+  .data-deletion dl {
+    grid-template-columns: minmax(0, 1fr);
   }
 
   .contact-info {
