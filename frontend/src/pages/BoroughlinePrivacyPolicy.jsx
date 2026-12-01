@@ -7,11 +7,11 @@ const BoroughlinePrivacyPolicy = () => {
         <article className="boroughline-card">
           <span className="boroughline-pill">Boroughline</span>
           <h1>Privacy Policy</h1>
-          <p className="boroughline-meta">Last updated: November 30, 2026</p>
+          <p className="boroughline-meta">Last updated: December 1, 2026</p>
 
           <p>
             This Privacy Policy explains how Boroughline handles information when you use
-            the app.
+            the app or visit the Boroughline website at boroughline.onrender.com.
           </p>
 
           <h2>Data We Collect</h2>
@@ -56,6 +56,17 @@ const BoroughlinePrivacyPolicy = () => {
               server restart. On iOS and Android, alarms are scheduled entirely on-device instead,
               and no server is involved.
             </li>
+            <li>
+              <strong>Website analytics:</strong> The public pages at boroughline.onrender.com use
+              HeyCatch. It collects the pages you visit, how you got there (such as the link or
+              site that sent you), your clicks and form submissions (but not what you type),
+              browser and device information, your IP address, and an approximate location based
+              on it. It also saves a random visitor ID in a cookie and your browser's storage to
+              recognize repeat visits. The cookie can last up to a year after your last visit. The
+              stored ID can stay until you clear it. Session recording is off. The analytics code
+              loads from esm.sh, which receives your IP address and basic browser information.
+              The Boroughline app, including its web version, doesn't use HeyCatch.
+            </li>
           </ul>
 
           <h2>How Data Is Used</h2>
@@ -66,16 +77,25 @@ const BoroughlinePrivacyPolicy = () => {
             <li>To manage subscriptions and check whether you have Boroughline Pro.</li>
             <li>To deliver departure-alarm notifications you've set, on web builds.</li>
             <li>To support reliability and debugging of app functionality.</li>
+            <li>To understand how people find and use our website.</li>
           </ul>
 
           <h2>Data Sharing</h2>
           <p>
             We do not sell your personal information. Data may be processed by service
-            providers required to operate app features — mapping and routing services (location
+            providers that help us run the app and website — mapping and routing services (location
             data, transiently), Resend (your email and message, only if you use the Contact
-            &amp; Feedback form), Google Play (payments), and RevenueCat (your random ID,
-            purchase and subscription history, and basic technical information) — consistent
-            with their own privacy terms.
+            &amp; Feedback form), Google Play (payments), RevenueCat (your random ID,
+            purchase and subscription history, and basic technical information), HeyCatch (the
+            website analytics described above), and esm.sh (your IP address and basic browser
+            information) — consistent with their own privacy terms.
+          </p>
+          <p>
+            HeyCatch uses other companies to process website analytics, including PostHog. For its
+            AI features, it can send this data through OpenRouter to AI model providers. HeyCatch
+            says its rules don't allow those providers to train on the data. HeyCatch and its
+            providers process data in the United States and other countries.{' '}
+            <a href="https://heycatch.ai/privacy">Read HeyCatch's privacy policy</a>.
           </p>
 
           <h2>Data Retention</h2>
@@ -88,11 +108,25 @@ const BoroughlinePrivacyPolicy = () => {
             ask us to delete them, unless we must keep them for legal or tax reasons. Resend may
             keep its own copy of form messages for a limited time.
           </p>
+          <p>
+            HeyCatch says it keeps website analytics for 2 months after our subscription ends,
+            then deletes the data or makes it permanently anonymous, unless we restart the
+            subscription or ask for the data to be deleted sooner.
+          </p>
 
           <h2>Your Choices</h2>
           <ul>
             <li>You can deny or revoke location permission in your device settings.</li>
             <li>You can remove saved locations and preferences in the app.</li>
+            <li>
+              You can clear or block cookies and site storage in your browser. Clearing both
+              removes your visitor ID, but a new one may be created on your next visit. Blocking
+              them doesn't stop all website analytics.
+            </li>
+            <li>
+              Our website analytics doesn't respond to Do Not Track or Global Privacy Control
+              signals.
+            </li>
             <li>You can <a href="#delete-data">ask us to delete your data</a>.</li>
           </ul>
 
@@ -116,6 +150,11 @@ const BoroughlinePrivacyPolicy = () => {
             <li>
               <strong>After you send your ID or order number:</strong> Uninstall Boroughline from
               all your devices. Opening or reinstalling the app can create a new record.
+            </li>
+            <li>
+              <strong>Website analytics:</strong> Say that your request includes website analytics,
+              and tell us roughly when you visited and which pages you viewed. These records aren't
+              linked to your name or email address, so we may not be able to find yours.
             </li>
           </ul>
           <p>
